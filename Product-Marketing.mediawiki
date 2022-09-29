@@ -1,12 +1,13 @@
-
+<br>
 
 __TOC__
 
+<br><br>
 
 =Product Marketing for RiReader=
 This is product marketing documentation to enable better understanding of RiReader use-cases as well as content for any future marketing the app should take on. See content implementation here: [https://www.ria.run/#/apps Link: ria.run]
 
------
+<br>
 
 ==Boilerplate Statements==
 ===Robust Statement (for understanding)===
@@ -15,7 +16,7 @@ RiReader is a neural net powered real-world helper app, designed for fans of phy
 ===Summarized Value===
 RiReader is an application offered on Web, iOS, and Android, which enables a user to both consume and retain data they've read from a physical book.
 
------
+<br>
 
 == Value Propositions (3) ==
 
@@ -28,3 +29,5 @@ Store contextual notes and tags with every book passage captured, to easily revi
 === (3) Think Bigger ===
 Understand your own reading style and authoring preferences with a weighted scoring system that evaluates the author's organization of content, effective use of examples, and much more
 
+<br>
+<br>
