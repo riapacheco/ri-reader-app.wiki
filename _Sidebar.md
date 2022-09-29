@@ -1,1 +1,1 @@
-Test
+[Discussion Board](https://github.com/riapacheco/ri-reader-app/discussions)
