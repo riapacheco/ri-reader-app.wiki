@@ -1,0 +1,17 @@
+__TOC__
+
+=Compodoc=
+This application uses [https://compodoc.app/ Compodoc] to generate and locally run a clean documentation site generated from comments used in the code itself. These are recognized via [https://jsdoc.app JSdoc comment tags]. Further, the generated site also showcases:
+# Visual representations of module relationships
+# Visual representations of routes
+# Descriptions of classes, interfaces, components, and the like
+
+==Usage==
+To view the documentation site:
+# Download the repo to your local machine
+# Run <code>npm ci</code> to install dependencies
+# Run <code>npm run docs</code> to generate the files
+# Navigate to the link returned by the above command to view the site
+
+<br>
+<br>
