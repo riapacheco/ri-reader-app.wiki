@@ -1,1 +1,20 @@
 __TOC__
+
+<br>
+
+# Background
+## Target Group
+
+## Scope
+
+<br>
+
+# UX/UI
+
+## User Workflow Stage / Development Epic
+
+## User Tasks / Features
+
+## User Flow / Next Stage
+
+<br>
