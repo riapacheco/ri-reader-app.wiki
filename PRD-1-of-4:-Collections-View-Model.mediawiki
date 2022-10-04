@@ -21,5 +21,6 @@ __TOC__
 
 = Requirements = 
 {|
-! Requirement !! User Story 
+! Requirement !! User Story !! Priority !! Release Version
+|-
 |}
