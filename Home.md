@@ -3,7 +3,7 @@ Welcome to the `RiReader` app Wiki! Since I was in product for quite a while bef
 
 ### Product Marketing Page
 The product marketing page is a quick summary of the value that the application provides expanded into multiple use-cases. It follows the typical enterprise Datasheet formula (which has never led anyone wrong) of: 
-> `Boilerplate` + `3 Value Propositions` + `Feature-to-Benefit List`
+> `{{ boilerplate statement }}` + `{{ 3 value propositions }}` + `{{ feature-to-benefit list }}`
 
 [Find it here](https://github.com/riapacheco/ri-reader-app/wiki/Product-Marketing)
 
