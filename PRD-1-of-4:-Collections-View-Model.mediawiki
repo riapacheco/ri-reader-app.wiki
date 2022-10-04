@@ -3,7 +3,8 @@ __TOC__
 <br>
 
 = Background =
-== Target Group ==
+== Purpose ==
+* The primary goal of this view is to enable the management of data that the user has already captured.
 
 == Scope ==
 
