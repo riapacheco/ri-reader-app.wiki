@@ -30,4 +30,15 @@ Store contextual notes and tags with every book passage captured, to easily revi
 Understand your own reading style and authoring preferences with a weighted scoring system that evaluates the author's organization of content, effective use of examples, and much more
 
 <br>
+
+== Feature-to-Benefit List ==
+Each feature has a 1-to-1 Benefit
+{|
+! Feature !! Benefit 
+|-
+| <strong>Smartphone Image-to-Text Conversion</strong> <br>Use neural net powered OCR technology to capture images of text (from your physical books, reports, and research papers) to be immediately converted to editable text || <strong>Uninterrupted Physical Book Reading</strong> <br>Keep the experience of reading physical books uninterrupted while never missing a beat on critical data points you'd still like to retain
+|-
+
+|}
+
 <br>
