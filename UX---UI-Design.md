@@ -16,4 +16,4 @@ In this view, I can:
 * To be continued...
 
 ### (1.4) Mockup Image
-![Mockup](https://ik.imagekit.io/fuc9k9ckt2b/SAMPLES/tr:q-100/UI400_U0n7MDheT?ik-sdk-version=javascript-1.4.3&updatedAt=1664853655042)
+![Screenshot](https://ik.imagekit.io/fuc9k9ckt2b/Collections_3x_0pB445sxh.png?ik-sdk-version=javascript-1.4.3&updatedAt=1664871569185)
