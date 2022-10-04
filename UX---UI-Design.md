@@ -1,11 +1,7 @@
 # (1) Collections View [Name is WIP]
 
 ## (1.1) Why am I here?
-I'm here to:
-* Find the passage I've been thinking about
-* Decide which book I'd like to read by jogging my memory on content
-* Find the passage I'm thinking of because I forgot the book title
-* Review all passages related to a book so I can give it a score
+I'm here to **Manage Existing Information** that I've stored as either a category (book), the passage itself, or author profiles.
 
 ## (1.2) What can I do here?
 In this view, I can:
