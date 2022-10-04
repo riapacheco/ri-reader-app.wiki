@@ -2,19 +2,19 @@ __TOC__
 
 <br>
 
-# Background
-## Target Group
+= Background =
+== Target Group ==
 
-## Scope
+== Scope ==
 
 <br>
 
-# UX/UI
+= User Experience =
 
-## User Workflow Stage / Development Epic
+== User Workflow Stage / Development Epic ==
 
-## User Tasks / Features
+== User Tasks / Features ==
 
-## User Flow / Next Stage
+== User Flow / Next App Stage ==
 
 <br>
