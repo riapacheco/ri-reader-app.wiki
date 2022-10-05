@@ -7,7 +7,7 @@ __TOC__
 == Entity Relationship Diagram ==
 ```mermaid
 erDiagram
-    books {
+    book {
         int8 id PK
         relation book_tags_junction_id FK
         relation user_id FK
@@ -21,7 +21,7 @@ erDiagram
         array book_tags FK
     }
 
-    book_tags {
+    book_tag {
         int8 id PK
         relation  book_tags_junction FK
         string label
@@ -34,10 +34,10 @@ erDiagram
         relation tag_id FK
     }
 
-    books }|--|| book_tags_junction: has_1
-    book_tags_junction ||--|{ book_tags: has_many
+    book }|--|| book_tags_junction: has_1
+    book_tags_junction ||--|{ book_tag: has_many
 
-    passages {
+    passage {
         int8 id PK
         relation book_id FK
         string body
@@ -47,18 +47,18 @@ erDiagram
         string parent_book_title
     }
 
-    books||--|{passages: has
+    book||--|{passage: has
 
-    passage_notes {
+    passage_note {
         int8 id PK
         relation passage_id FK
         string body
         timestamptz created_at
     }
 
-    passages||--o{passage_notes:has
+    passage||--o{passage_note:has
 
-    book_scores {
+    book_score {
         int8 id PK
         number book_id FK
         number total_weight
@@ -66,9 +66,9 @@ erDiagram
         number final_score
     }
 
-    books||--||book_scores: has
+    book||--||book_score: has
 
-    score_categories {
+    score_category {
         int8 id PK
         number book_score_id FK
         string label
@@ -78,9 +78,9 @@ erDiagram
         number value
     }
 
-    book_scores||--|{score_categories: creates-and-manages
+    book_score||--|{score_category: creates-and-manages
 
-    auth_users {
+    auth_user {
         string user_uid PK
         string email
         number phone
@@ -89,9 +89,9 @@ erDiagram
         timestamptz last_sign_in
     }
 
-    auth_users||--||users:is
+    auth_user||--||user:is
 
-    users {
+    user {
         int8 id PK
         relation book_id FK
         relation auth_user_id
@@ -101,8 +101,7 @@ erDiagram
         string avatar
     }
     
-    books |o--||users:has
-
+    book |o--||user:has
 ```
 
 <br>
