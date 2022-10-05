@@ -21,7 +21,7 @@ The purpose of a user story is to enable development discussions (on an intuitiv
 I tried to skip this step, since this is the first time I'm approaching an application as a developer and I like to think that I'm an intuitive artist when it comes to my code. However, the truth is **I was a fool for thinking I could**. This page is where you'll find mockups (AdobeXD) as well as a breakdown of each view from the user's perspective using <strong>Scott Belsky's super effective UX Discovery formula</strong><sup>3</sup> of: 
 > <sup>3</sup><strong>UX Discovery Formula</strong> <br><code>{{ why am I here? }}</code> <br>+ <code>{{ what can I do here? }}</code> <br>+ <code>{{ what's next? }}</code>. 
 
-[View the Doc here](https://github.com/riapacheco/ri-reader-app/wiki/UX---UI-Design)
+[View the Doc here](https://github.com/riapacheco/ri-reader-app/wiki/UX---UI-Design)<br>
 [View UI XD Link](https://xd.adobe.com/view/d7da5f7b-1d5d-49ab-9eab-0aa27669d8ec-8289/?fullscreen&hints=off)
 
 
