@@ -2,7 +2,7 @@ __TOC__
 
 <br>
 
-= Data Structures =
+= Structures & Relationships =
 
 == Entity Relationship Diagram ==
 ```mermaid
@@ -227,7 +227,7 @@ export interface IInsight {
 
 <br>
 
-= Data Models = 
+= Models, Aggregators, and Instantiators= 
 
 == PassageCollection ==
 ```typescript
