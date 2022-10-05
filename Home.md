@@ -1,5 +1,5 @@
-# Welcome!
-Welcome to the `RiReader` app Wiki! Since I was in product for quite a while before I finally switched to development (hella recently), you can find some of the typical product docs(ish) I use when running dev cycles. As a developer, I still can't deny how useful they have been through this process (even if I tried to skip a few unsuccessfully). To view any of these pages, use the sidebar to the right of this screen. Below are a few summaries.
+# A Documentation Space
+Welcome to the `RiReader` app Wiki! Since I was a product manager for quite a while before _finally_ switching to software development recently, I'm pretty much utilizing this wiki as a product documentation space. Not that I want to jump back to product or anything... it's just that we have it for a reason... to make app planning/development easier and to ensure that what's produced consistently focuses on the user. To view any of these pages, use the sidebar to the right of this screen. Below are a few summaries.
 
 ## Product Marketing
 The product marketing page is a quick summary of the value that the application provides expanded into multiple use-cases. It follows the typical <strong>Enterprise Data Sheet formula</strong><sup>1</sup> (which has never led anyone wrong) of: 
