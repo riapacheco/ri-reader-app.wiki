@@ -31,9 +31,9 @@ Though in an ideal world I could have skipped this part... we're not living in a
 
 ## PRD (Product Requirements Documents)
 I _really_ thought I could have bypassed this. However, **who would want to bypass a single source of truth that compiles all planning and tools into a single interface?** _sigh_. There's a PRD for each epic (so ~4 in total). These are for the following `view-models`:
-1. Collections
-2. Insights
-3. Capture
-4. Account
+1. [Collections](https://github.com/riapacheco/ri-reader-app/wiki/PRD-1-of-4:-Collections-View-Model)
+2. [Insights](https://github.com/riapacheco/ri-reader-app/wiki/PRD-2-of-4:-Insights-View-Model)
+3. [Capture](https://github.com/riapacheco/ri-reader-app/wiki/PRD-3-of-4:-Capture-View-Model)
+4. [Account](https://github.com/riapacheco/ri-reader-app/wiki/PRD-4-of-4:-Account-Profile-MGMT)
 
 <br><br><br>
