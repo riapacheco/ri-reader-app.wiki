@@ -8,7 +8,7 @@ The product marketing page is a quick summary of the value that the application 
 [Find it here](https://github.com/riapacheco/ri-reader-app/wiki/Product-Marketing)
 
 ### User Stories
-This is likely going to be a bit sloppy since it doesn't make sense to run a full sprint. However, I can't deny the value of good **user stories**<sup>2</sup>, so for now I'll be storing them here. You might find ERDs and potential remnants of PRDs (if I feel like it). But let's not hold our breath here. I'm a developer now. lolol. User story syntax is as follows: 
+The purpose of a user story is to enable development discussions (on an intuitive level) but contain them so that they don't pull at a developer's cognitive load. User story syntax is as follows: 
 > <sup>2</sup><strong>User Story Syntax</strong> <br>As a <code>{{ user role }}</code>, <br>I want <code>{{ user objective, task, or experience }}</code>, <br>so that <code>{{ user outcome }}</code>
 
 [Find it here](https://github.com/riapacheco/ri-reader-app/wiki/Dev-Cycle-Docs)
