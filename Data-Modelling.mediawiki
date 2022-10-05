@@ -40,9 +40,9 @@ erDiagram
     passages {
         int8 id PK
         relation book_id FK
-        string passage_body
+        string body
         timestamptz created_at
-        string passage_note
+        string note
         number page_number
     }
 
@@ -101,6 +101,7 @@ erDiagram
     }
     
     books |o--||users:has
+
 ```
 
 <br>
