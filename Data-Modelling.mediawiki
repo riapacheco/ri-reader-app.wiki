@@ -18,7 +18,6 @@ erDiagram
         string cover_image
         number passage_count
         timestamptz created_at
-
     }
 
     book_tags {
@@ -27,7 +26,14 @@ erDiagram
         timestamptz created_at
     }
 
-    books}|--o{book_tags: creates
+    book_tags_junction {
+        int8 id PK
+        relation book_id FK
+        relation tag_id FK
+    }
+
+    books }|--|| book_tags_junction: has_1
+    book_tags_junction ||--|{ book_tags: has_many
 
     passages {
         int8 id PK
