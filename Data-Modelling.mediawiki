@@ -192,8 +192,23 @@ export interface IUser extends IAuthUser {
 
 == Instantiated Interfaces ==
 
+<br>
+
+=== IBookCollection ==
+```typescript
+export interface IBookCollection extends IBook {
+
+}
+```
 
 <br>
+
+=== IPassageCollection==
+```typescript
+export interface IPassageCollection extends IPassage {
+  
+}
+```
 
 -----
 
