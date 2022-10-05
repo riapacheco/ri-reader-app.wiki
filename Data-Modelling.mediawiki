@@ -229,8 +229,6 @@ export interface IInsight {
 
 = Data Models = 
 
-<br>
-
 == PassageCollection ==
 ```typescript
 export class PassageCollection {
