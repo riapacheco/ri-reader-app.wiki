@@ -44,6 +44,7 @@ erDiagram
         timestamptz created_at
         string note
         number page_number
+        string parent_book_title
     }
 
     books||--|{passages: has
