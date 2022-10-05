@@ -2,13 +2,6 @@ __TOC__
 
 <br>
 
-= Background =
-== Target Group ==
-
-== Scope ==
-
-<br>
-
 = User Experience =
 
 == User Workflow Stage / Development Epic ==
@@ -23,6 +16,7 @@ __TOC__
 {|
 ! Requirement !! User Story !! Priority !! Release Version
 |-
+| Must receive a <i>styled</i> confirmation email with a temp token || 
 |}
 
 <br>
