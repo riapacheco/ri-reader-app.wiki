@@ -188,6 +188,24 @@ export interface IUser extends IAuthUser {
 }
 ```
 
+<br>
+
+== Instantiated Interfaces ==
+
+
+<br>
+
 -----
 
+<br>
+
 = Data Models = 
+
+<br>
+
+== PassageCollection ==
+```typescript
+export class PassageCollection {
+  constructor(passageColData: IPassageCollection) {}
+}
+```
