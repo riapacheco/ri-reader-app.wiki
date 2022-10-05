@@ -1,5 +1,9 @@
 # A Documentation Space
-Welcome to the `RiReader` app Wiki! Since I was a product manager for quite a while before _finally_ switching to software development, I'm pretty much utilizing this wiki as a product documentation space. I'm **not** doing this because I'd like to jump back into product. I'm doing this because, as a developer that's building a full stack application from scratch, it's difficult to manage one's focus and ensure that whatever is being built will stick to the plan and solve the user's problem! Thus, I've only picked out the parts of PM I've deemed absolutely necessary for building a targeted user experience... unfortunately.. it still involves things like ERDs and PRDs. Anyway, take a look around and feel free to reach out if you have any questions, as I'd love to empower any fellow developers with some great tools for managing the development cycle! Below are a few summaries of what this "wiki" contains:
+Welcome to the `RiReader` app Wiki! Since I was a product manager for quite a while before _finally_ switching to software development, I'm pretty much utilizing this wiki as a product documentation space. I'm **not** doing this because I'd like to jump back into product. I'm doing this because, as a developer that's building a full stack application from scratch, it's difficult to manage one's focus and ensure that whatever is being built will stick to the plan and solve the user's problem! 
+
+Thus, I've only picked out the parts of PM I've deemed absolutely necessary for building a targeted user experience... unfortunately.. it still involves things like ERDs and PRDs. Anyway, take a look around and feel free to reach out if you have any questions, as I'd love to empower any fellow developers with some great tools for managing the development cycle! Below are a few summaries of what this "wiki" contains.
+
+<br>
 
 ## Product Marketing
 The product marketing page is a quick summary of the value that the application provides expanded into multiple use-cases. It follows the typical <strong>Enterprise Data Sheet formula</strong><sup>1</sup> (which has never led anyone wrong) of: 
