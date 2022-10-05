@@ -2,7 +2,7 @@ __TOC__
 
 <br>
 
-= Data Models =
+= Data Structures =
 
 == Entity Relationship Diagram ==
 ```mermaid
@@ -187,3 +187,7 @@ export interface IUser extends IAuthUser {
   auth_user_id?: number; // FK
 }
 ```
+
+-----
+
+= Data Models = 
