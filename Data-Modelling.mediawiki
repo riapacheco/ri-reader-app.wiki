@@ -2,8 +2,9 @@ __TOC__
 
 <br>
 
-= ERD =
+= Data Models =
 
+== Entity Relationship Diagram ==
 ```mermaid
 erDiagram
     books {
@@ -88,8 +89,8 @@ erDiagram
 
 <br>
 
-= Interfaces = 
-== IBook ==
+== Interfaces ==
+=== IBook ===
 ```typescript
 export interface IBook {
   id?: number;
@@ -104,7 +105,7 @@ export interface IBook {
 
 <br>
 
-== IBookTag ==
+=== IBookTag ===
 ```typescript
 export interface IBookTag {
   id?: number;
@@ -116,7 +117,7 @@ export interface IBookTag {
 
 <br>
 
-== IPassage ==
+=== IPassage ===
 ```typescript
 export interface IPassage {
   id?: number;
@@ -130,7 +131,7 @@ export interface IPassage {
 
 <br>
 
-== IBookScore ==
+=== IBookScore ===
 ```typescript
 export interface IBookScore {
   id?: number;
@@ -144,7 +145,7 @@ export interface IBookScore {
 
 <br>
 
-== IScoreCategory ==
+=== IScoreCategory ===
 ```typescript
 export interface IScoreCategory {
   id?: number;
@@ -159,7 +160,7 @@ export interface IScoreCategory {
 
 <br>
 
-== IAuthUser ==
+=== IAuthUser ===
 ```typescript
 export interface IAuthUser {
   user_uid?: string;
@@ -173,7 +174,7 @@ export interface IAuthUser {
 
 <br>
 
-== IUser ==
+=== IUser ===
 ```typescript
 export interface IUser extends IAuthUser {
   id?: number;
