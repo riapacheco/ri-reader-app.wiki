@@ -34,7 +34,7 @@ erDiagram
         relation tag_id FK
     }
 
-    book }|--|| book_tags_junction: has_1
+    book }|--|| book_tags_junction: has_one
     book_tags_junction ||--|{ book_tag: has_many
 
     passage {
@@ -47,7 +47,7 @@ erDiagram
         string parent_book_title
     }
 
-    book||--|{passage: has
+    book||--|{passage: has_many
 
     passage_note {
         int8 id PK
@@ -56,7 +56,7 @@ erDiagram
         timestamptz created_at
     }
 
-    passage||--o{passage_note:has
+    passage||--o{passage_note:has_none_or_many
 
     book_score {
         int8 id PK
@@ -66,7 +66,7 @@ erDiagram
         number final_score
     }
 
-    book||--||book_score: has
+    book||--||book_score: has_one
 
     score_category {
         int8 id PK
@@ -78,7 +78,7 @@ erDiagram
         number value
     }
 
-    book_score||--|{score_category: creates-and-manages
+    book_score||--|{score_category: has_many
 
     auth_user {
         string user_uid PK
@@ -101,7 +101,7 @@ erDiagram
         string avatar
     }
     
-    book |o--||user:has
+    book |o--||user:has_one
 ```
 
 <br>
