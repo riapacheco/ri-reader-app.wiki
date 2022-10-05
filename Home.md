@@ -7,7 +7,7 @@ The product marketing page is a quick summary of the value that the application 
 
 [Find it here](https://github.com/riapacheco/ri-reader-app/wiki/Product-Marketing)
 
-### Dev Cycle Docs
+### User Stories
 This is likely going to be a bit sloppy since it doesn't make sense to run a full sprint. However, I can't deny the value of good **user stories**<sup>2</sup>, so for now I'll be storing them here. You might find ERDs and potential remnants of PRDs (if I feel like it). But let's not hold our breath here. I'm a developer now. lolol. User story syntax is as follows: 
 > <sup>2</sup><strong>User Story Syntax</strong> <br>As a <code>{{ user role }}</code>, <br>I want <code>{{ user objective, task, or experience }}</code>, <br>so that <code>{{ user outcome }}</code>
 
@@ -18,5 +18,13 @@ I tried to skip this step, since this is the first time I'm approaching an appli
 > <sup>3</sup><strong>UX Discovery Formula</strong> <br><code>{{ why am I here? }}</code> <br>+ <code>{{ what can I do here? }}</code> <br>+ <code>{{ what's next? }}</code>. 
 
 [Find it here](https://github.com/riapacheco/ri-reader-app/wiki/UX---UI-Design)
+
+
+### Data Modelling
+Though in an ideal world I could have skipped this part... we're not living in an ideal world. So, this page contains how the data in the app will be structured and how different entities relate to each other; as well as how data will be instantiated and manipulated after it's called into the client. It's broken down as follows:
+* Entity Relationship Diagram [ERD]
+* Interfaces [straight data types]
+* Instantiated Interfaces [extended interfaces]
+* Models, Aggregators, and Instantiators [models, services, and that sort of thing]
 
 <br><br><br>
