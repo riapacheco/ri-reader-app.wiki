@@ -26,7 +26,9 @@ __TOC__
 |-
 | Search || Search field returns data that filters through every known property of <code>Books</code>, <code>Passages</code>, and <code>Authors</code> || Just needs a <code>filter-all.pipe</code>
 |-
-| Add Passage to Listed Book || Each listed book has available options - <code>Add Passage</code> to book and <code>Edit Book Details</code>
+| Add Passage to Listed Book || Each listed book has available options - <code>Add Passage</code> to book and <code>Edit Book Details</code> || Activates <code>capture</code> route and init processes
+|-
+| Edit Book Details || When choosing to edit a book, a summary slide-up sheet appears with a form that enables the user to edit information and update the database || <code>bottom-sheet.component</code>
 |}
 
 <br>
