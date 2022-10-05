@@ -1,0 +1,103 @@
+__TOC__
+
+<br>
+
+= ERD =
+
+```mermaid
+erDiagram
+    books {
+        int8 id PK
+        relation passages FK
+        relation book_tags FK
+        relation user_id FK
+        string title
+        string author
+        string cover_image
+        number passage_count
+        timestamptz created_at
+    }
+
+    book_tags {
+        int8 id PK
+        relation book_id FK
+        timestamptz created_at
+    }
+
+    books}|--o{book_tags: creates
+
+    passages {
+        int8 id PK
+        relation book_id FK
+        string passage_body
+        timestamptz created_at
+        string passage_note
+        number page_number
+    }
+
+    books||--|{passages: has
+
+
+
+    book_scores {
+        int8 id PK
+        number book_id FK
+        number total_weight
+        number total_value
+        number final_score
+    }
+
+    books||--||book_scores: has
+
+    score_categories {
+        int8 id PK
+        number book_score_id FK
+        string category_name
+        timestamptz created_at
+        string description
+        number weight
+        number value
+    }
+
+    book_scores||--|{score_categories: creates-and-manages
+
+    auth_users {
+        string user_uid PK
+        string email
+        number phone
+        string provider
+        timestamptz created
+        timestamptz last_sign_in
+    }
+
+    auth_users||--||users:is
+
+    users {
+        int8 id PK
+        relation book_id FK
+        relation auth_user_id
+        string full_name
+        boolean is_subscribed
+        string payment_interval
+        string avatar
+    }
+    
+    books |o--||users:has
+
+```
+
+<br>
+
+= Interfaces = 
+== IBook ==
+```typescript
+export interface IBook {
+  id?: number;
+  title?: string;
+  created_at?: timesstamptz;
+  author?: string;
+  cover_image?: string;
+  passage_count?: number;
+  user_id?: number; // FK
+}
+```
