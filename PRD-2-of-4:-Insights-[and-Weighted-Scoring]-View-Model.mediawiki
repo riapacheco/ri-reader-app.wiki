@@ -9,7 +9,7 @@ __TOC__
 {|
 ! Epic title !! Expanded User Story
 |-
-| Help Me Easily Understand how I Read with Visuals || As a user, I want the power of weighted scoring to resonate intuitively 
+| Help Me Learn More About Myself as a Reader || As a user, I want the power of weighted scoring to resonate intuitively so that I can understand my own preferences and how those preferences typically perform against different book genres or tags
 |}
 
 === User Tasks / Features ===
