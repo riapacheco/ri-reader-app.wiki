@@ -24,6 +24,9 @@ __TOC__
 |-
 | Drag to Reorder || Switch off <code>Sort</code> to enable manual dragging of items in the lists to re-order them || Angular <code>DragDropModule</code> from <code>@angular/cdk</code>
 |-
+| Search || Search field returns data that filters through every known property of <code>Books</code>, <code>Passages</code>, and <code>Authors</code> || Just needs a <code>filter-all.pipe</code>
+|-
+| Add Passage to Listed Book || Each listed book has available options - <code>Add Passage</code> to book and <code>Edit Book Details</code>
 |}
 
 <br>
