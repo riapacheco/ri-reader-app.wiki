@@ -101,3 +101,88 @@ export interface IBook {
   user_id?: number; // FK
 }
 ```
+
+<br>
+
+== IBookTag ==
+```typescript
+export interface IBookTag {
+  id?: number;
+  tag_name?: string;
+  created_at?: timestamptz;
+  color_code?: string;
+}
+```
+
+<br>
+
+== IPassage ==
+```typescript
+export interface IPassage {
+  id?: number;
+  passage_body?: string;
+  page_number?: number;
+  created_at?: timestamptz;
+  passage_note?: string;
+  book_id?: number;
+}
+```
+
+<br>
+
+== IBookScore ==
+```typescript
+export interface IBookScore {
+  id?: number;
+  created_at?: timestamptz;
+  total_weight?: number;
+  total_value?: number;
+  final_score?: number;
+  weighted_score_ids?: number[]; // FK | not actually in table
+}
+```
+
+<br>
+
+== IScoreCategory ==
+```typescript
+export interface IScoreCategory {
+  id?: number;
+  category_name?: string;
+  description?: string;
+  weight?: number;
+  value?: number;
+  created_at?: timestamptz;
+  book_score_id?: number; // FK
+}
+```
+
+<br>
+
+== IAuthUser ==
+```typescript
+export interface IAuthUser {
+  user_uid?: string;
+  email?: string;
+  phone?: string;
+  provider?: string;
+  created?: timestamptz;
+  last_sign_in?: timestamptz;
+}
+```
+
+<br>
+
+== IUser ==
+```typescript
+export interface IUser extends IAuthUser {
+  id?: number;
+  full_name?: string;
+  is_subscribed?: boolean;
+  payment_interval?: string;
+  avatar?: string;
+
+  book_ids?: number[]; // FK
+  auth_user_id?: number; // FK
+}
+```
