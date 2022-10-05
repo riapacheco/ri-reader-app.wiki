@@ -194,13 +194,13 @@ export interface IUser extends IAuthUser {
 
 == Instantiated Interfaces ==
 
-<br>
-
 === IBookCollection ===
 ```typescript
 export interface IBookCollection extends IBook {
-  passages?: IPassage[];
-  passage_count?: number;
+  books?: IBook[]; // indexed
+  passage_count?: number; // calculated in model
+  last_index?: number;
+  tags?: IBookTag[];
 }
 ```
 
@@ -209,9 +209,19 @@ export interface IBookCollection extends IBook {
 === IPassageCollection ===
 ```typescript
 export interface IPassageCollection extends IPassage {
-  
+  passages?: IPassage[];
+  parent_book?: string; // assigned in model
+  last_index?: number;
 }
 ```
+
+=== IInsights ===
+```typescript
+export interface IInsight {
+  //tba
+}
+```
+
 
 -----
 
