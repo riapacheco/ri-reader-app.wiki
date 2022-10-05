@@ -69,7 +69,7 @@ erDiagram
     score_categories {
         int8 id PK
         number book_score_id FK
-        string category_name
+        string label
         timestamptz created_at
         string description
         number weight
@@ -100,7 +100,6 @@ erDiagram
     }
     
     books |o--||users:has
-
 ```
 
 <br>
