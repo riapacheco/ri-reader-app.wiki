@@ -9,7 +9,6 @@ __TOC__
 erDiagram
     books {
         int8 id PK
-        relation passages FK
         relation book_tags_junction_id FK
         relation user_id FK
         relation book_score_id FK
@@ -18,6 +17,8 @@ erDiagram
         string cover_image
         number passage_count
         timestamptz created_at
+        array passages FK
+        array book_tags FK
     }
 
     book_tags {
