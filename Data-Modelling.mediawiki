@@ -46,7 +46,14 @@ erDiagram
 
     books||--|{passages: has
 
+    passage_notes {
+        int8 id PK
+        relation passage_id FK
+        string body
+        timestamptz created_at
+    }
 
+    passages||--o{passage_notes:has
 
     book_scores {
         int8 id PK
