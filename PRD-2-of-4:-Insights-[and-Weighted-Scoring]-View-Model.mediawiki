@@ -1,0 +1,43 @@
+__TOC__
+
+
+<br>
+
+== User Experience ==
+
+===Epic===
+{|
+! Epic title !! Expanded User Story
+|-
+| Help Me Easily Understand how I Read with Visuals || As a user, I want the power of weighted scoring to resonate intuitively 
+|}
+
+=== User Tasks / Features ===
+{|
+! Potential Features !! User Task or Outcome !! Notes or Tech
+|-
+| Drag Drop Interface for Weighted Scoring || Provide a visual representation of 5 categories where the user can drag points from one category to the other so that they can visually consume the concept of weighted scores || <code>@angular/cdk</code>'s <code>DragDropModule</code> with <code>onDropEvent</code> shifting points from weight and value
+|}
+
+=== User Flow / Next Stage ===
+```mermaid
+flowchart LR
+  1(Set Weighted Categories)-->2[Capture Passages]
+  1-->3[Create First Book]
+
+```
+
+<br>
+
+= Requirements = 
+{|
+! Requirement !! User Story !! Priority !! Release Version
+|-
+|}
+
+<br>
+
+= User Interface = 
+
+<br>
+
