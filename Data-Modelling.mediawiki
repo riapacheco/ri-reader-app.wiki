@@ -10,7 +10,7 @@ erDiagram
     books {
         int8 id PK
         relation passages FK
-        relation book_tags FK
+        relation book_tags_junction_id FK
         relation user_id FK
         relation book_score_id FK
         string title
@@ -22,7 +22,8 @@ erDiagram
 
     book_tags {
         int8 id PK
-        relation book_id FK
+        relation  book_tags_junction FK
+        string label
         timestamptz created_at
     }
 
