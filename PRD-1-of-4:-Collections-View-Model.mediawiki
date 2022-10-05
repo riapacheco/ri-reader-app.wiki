@@ -2,23 +2,41 @@ __TOC__
 
 <br>
 
-= Background =
-== Purpose ==
-* The primary goal of this view is to enable the management of data that the user has already captured.
-
-== Scope ==
-
-<br>
-
 = User Experience =
-
-== User Workflow Stage / Development Epic ==
-
-== User Tasks / Features ==
-
-== User Flow / Next App Stage ==
+=== Epic === 
+{|
+! Epic title !! Expanded User Story 
+|-
+| <strong>Help Me Intuitively Manage Lots of Information</strong> || As a user, I want to manage my passages library in a way that enables ongoing re-understanding of the data and in a way that allows my eventual review to be accurate.
+|}
 
 <br>
+
+=== Tasks ===
+{|
+! Potential Features !! User Task or Outcome !! Notes or Tech
+|-
+| Toggle Between List Types || Toggle between the <code>Book</code> list and <code>Passages</code> list
+|-
+| Filter by Tag(s) || Filter <code>Book</code> list by tag or combination of tags
+|-
+| Sort list || Sort by <code>date</code> or by letter
+|-
+| Drag to Reorder || Switch off <code>Sort</code> to enable manual dragging of items in the lists to re-order them || Angular <code>DragDropModule</code> from <code>@angular/cdk</code>
+|-
+|}
+
+<br>
+
+=== User Flow / Next App Stage ===
+```mermaid
+flowchart LR
+  manage(Manage information)-->score[Score book with weighted scoring system]
+  manage-->edit[Edit book information]
+  manage-->capture[Add new passage to existing book]
+```
+
+<br><br>
 
 = Requirements = 
 {|
