@@ -12,11 +12,13 @@ erDiagram
         relation passages FK
         relation book_tags FK
         relation user_id FK
+        relation book_score_id FK
         string title
         string author
         string cover_image
         number passage_count
         timestamptz created_at
+
     }
 
     book_tags {
@@ -194,16 +196,17 @@ export interface IUser extends IAuthUser {
 
 <br>
 
-=== IBookCollection ==
+=== IBookCollection ===
 ```typescript
 export interface IBookCollection extends IBook {
-
+  passages?: IPassage[];
+  passage_count?: number;
 }
 ```
 
 <br>
 
-=== IPassageCollection==
+=== IPassageCollection ===
 ```typescript
 export interface IPassageCollection extends IPassage {
   
